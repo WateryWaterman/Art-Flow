@@ -23,89 +23,82 @@ NO_CORS_HOSTS = [
 ]
 
 CMA_PINNED = [
-    '296869',  # Peony Floor Lamp with a Bamboo Base
-    '160043',  # Cypriot Vase
-    '127964',  # A Basement Shop in Cracow
-    '129167',  # The Game of Checkers
-    '104896',  # Convalescents
-    '104982',  # Miss Ida Heath, English Dancer
-    '106983',  # Self-Portrait
-    '120810',  # Paul Cézanne
-    '123915',  # Woman in a Striped Dress
-    '125919',  # At the Theatre
-    '125920',  # Street at Evening in the Rain
-    '144595',  # Documents Decoratifs: Oriental Poppies
-    '144596',  # Documents Decoratifs: Plate 38
-    '146361',  # Viviane
-    '148499',  # Andalusia at the Time of the Moors
-    '148502',  # Bookstore Ed. Sagot
-    '148689',  # Pinning the Hat
+    '142655',  # Perfume Bottle
+    '142716',  # Hinds House Window
+    '104985',  # At the Moulin Rouge: La Goulue and Her Sister
+    '107059',  # Yvette Guilbert Intoxicated
+    '108591',  # Sheep
+    '120812',  # The Tuileries Garden
+    '124708',  # Mothu et Doria - Scènes impressionistes
+    '125921',  # The Arc de Triomphe
+    '125922',  # Street Corner Seen from Above
+    '128879',  # Children's Games
+    '144597',  # Documents Decoratifs: Sweet Peas
+    '144598',  # Documents Decoratifs: Plate 41
+    '149254',  # Ice Skating Rink
+    '150218',  # Summer Concert
+    '155939',  # Young Woman Reading
 ]
 
 VAM_PINNED = [
-    'O62471',  # Chair for 78 Derngate
-    'O62985',  # Charles Rennie Mackintosh Armchair
-    'O114197',  # Club chair, model B3
-    'O1159333',  # Breuer, Marcel Lajos Dining chair
-    'O15896',  # Design for a writing table
-    'O166674',  # Design for a long folding chair in wood. c.1935-39. Side elevation and detail of legs, scale 1:10.
-    'O166675',  # Perspective sketches (8 on 1 sheet) for various types of chair with tubular frames.
-    'O16956',  # Liberty & Co. Ltd. Dressing table
-    'O187308',  # Thonet Pair of children's chairs
-    'O25163',  # Thonet Child's chair
-    'O301112',  # Liberty & Co. Ltd. Chair
-    'O321659',  # Greene and Greene Chair
-    'O49610',  # Majorelle, Louis Armchair
+    'O78018',  # Domino table
+    'O1325211',  # Breuer, Marcel Lajos Table
+    'O133508',  # Three Nesting Tables
+    'O321657',  # Liberty & Co. Ltd. Pair of armchairs
+    'O34059',  # Dining chair
+    'O49616',  # Bugatti, Carlo Armchair
+    'O49617',  # Majorelle, Louis Cabinet
+    'O53151',  # Godwin, Edward William Armchair
+    'O545969',  # Design for a metal framed chair
+    'O56348',  # Wright, Frank Lloyd Armchair
+    'O60317',  # Les Baigneuses [The Bathers]
+    'O8144',  # St George Cabinet
+    'O88648',  # Hoffmann, Josef Tablecloth
+    'O115054',  # 'Crate' chair
+    'O550901',  # Hire a coach For Party Travel Anywhere in Britain
 ]
 
 BUILDINGS = [
     {
-        "match": 'crown hall',
-        "title": 'Crown Hall',
-        "maker": 'Ludwig Mies van der Rohe',
-        "year": '1956',
-        "intro": '密斯在伊利諾理工的皇冠廳。一無柱的大空間被懸吊在黑色鋼梁之下。',
-    },
-    {
-        "match": 'seagram',
-        "title": 'Seagram Building',
-        "maker": 'Ludwig Mies van der Rohe',
-        "year": '1958',
-        "intro": '密斯的西格拉姆大廈。銅質幕牆與前廣場把高層建築收成一根完整的柱式。',
-    },
-    {
-        "match": 'guggenheim',
-        "title": 'Solomon R. Guggenheim Museum',
-        "maker": 'Frank Lloyd Wright',
-        "year": '1959',
-        "intro": '賴特的古根海姆美術館。螺旋坡道把參觀做成連續的下旋，外觀是一條向上展開的白帶。',
-    },
-    {
-        "match": 'robie house',
-        "title": 'Robie House',
-        "maker": 'Frank Lloyd Wright',
-        "year": '1910',
-        "intro": '賴特的羅比住宅。深遠的水平屋簷與磚牆是草原住宅最完整的一張構圖。',
-    },
-    {
-        "match": 'twa',
-        "title": 'TWA Flight Center',
-        "maker": 'Eero Saarinen',
-        "year": '1962',
-        "intro": '沙里寧的 TWA 航站。混凝土殼體像展開的翼，把流動寫進結構。',
-    },
-    {
-        "match": 'la tourette|sainte marie de la tourette',
-        "title": 'Sainte Marie de La Tourette',
+        "match": 'unit[eé] d.habitation|cite radieuse|cité radieuse',
+        "title": "Unité d'Habitation",
         "maker": 'Le Corbusier',
+        "year": '1952',
+        "intro": '柯布西耶的馬賽公寓。架空的混凝土巨構把街道疊進一棟大樓。',
+    },
+    {
+        "match": 'einstein',
+        "title": 'Einstein Tower',
+        "maker": 'Erich Mendelsohn',
+        "year": '1921',
+        "intro": '門德爾松的愛因斯坦塔。流線型塔樓像從地面擠出來的雕塑，是表現主義建築的原型。',
+    },
+    {
+        "match": 'stockholm public library|stadsbibliotek',
+        "title": 'Stockholm Public Library',
+        "maker": 'Gunnar Asplund',
+        "year": '1928',
+        "intro": '阿斯普隆德的斯德哥爾摩市立圖書館。圓柱閱覽室壓在一個簡潔的基座上。',
+    },
+    {
+        "match": 'villa m[uü]ller|muller house',
+        "title": 'Villa Müller',
+        "maker": 'Adolf Loos',
+        "year": '1930',
+        "intro": '路斯的穆勒宅。沒有裝飾的立方體外殼裡，是複雜的空間平面。',
+    },
+    {
+        "match": 'stahl house|case study house 22|case study house no.? 22',
+        "title": 'Stahl House',
+        "maker": 'Pierre Koenig',
         "year": '1960',
-        "intro": '柯布西耶的拉圖雷特修道院。斜坡上的混凝土盒子把修士的日常收成光線與走道。',
+        "intro": '科尼希的史塔爾住宅。玻璃盒子懸在洛杉磯夜景之上，是加州現代主義最清楚的一張構圖。',
     },
 ]
 
 TARGET_MIN = 32
 TARGET_MAX = 36
-TARGET = 36
+TARGET = 35
 ARCH_MAX = 6
 FURN_MAX = 14
 
@@ -360,12 +353,11 @@ def victoria() -> list[dict]:
 
 def commons_few() -> list[dict]:
     queries = [
-        'Crown Hall 1.jpg',
-        'Seagram Building Nov 2025 01.jpg',
-        'Frank Lloyd Wright - New York, NY - Solomon R. Guggenheim Museum (A).jpg',
-        'Bathroom, Frederick C. Robie House, Woodlawn Avenue and 58th Street, Hyde Park, Chicago, IL - 54213666711.jpg',
-        "Eero Saarinen's TWA Flight Center.JPG",
-        'Couvent Sainte-Marie de La Tourette Detail 1.jpg',
+        "Cité radieuse Marseille @ Cité de l'architecture et du patrimoine 01.jpg",
+        'A22 2007-06 Einsteinturm Sonnenuhr p6070062.jpg',
+        'Asplund Stockholms stadsbibliotek 01 (photo by Seier on Flickr).jpg',
+        'Villa Muller 046.jpg',
+        'Case Study House No. 22.JPG',
     ]
     out: list[dict] = []
     seen: set[str] = set()
@@ -469,7 +461,7 @@ DROP = re.compile(
 )
 
 WANT = re.compile(
-    'poster|lithograph|plakat|albers|mucha|lautrec|grasset|morris|wright|ph[äa]nomen|wallpaper|strawberry|peacock|vase|chair|stool|table|bench|cabinet|thonet|hoffmann|sussex|thebes|mackmurdo|bugatti|majorelle|bauhaus|cassandre|alphabet|type|specimen|textile|paimio|secession|lembrée|lorenzaccio|sagot|vuillard|bonnard|werkstätte|book jacket|furniture|moser|salk|fallingwater|pantheon|farnsworth|savoye|ronchamp|kahn|notre-dame-du-haut|notre dame du haut|Notre|Dame|Haut|Corbusier|tugendhat|Villa|Tugendhat|Ludwig|Mies|Rohe|neue nationalgalerie|new national gallery|Neue|Nationalgalerie|Ludwig|Mies|Rohe|villa mairea|mairea|Villa|Mairea|Alvar|Aalto|kimbell|Kimbell|Museum|Louis|exeter|Phillips|Exeter|Academy|Library|Louis|crown hall|Crown|Hall|seagram|Seagram|Building|guggenheim|Solomon|Guggenheim|Frank|Lloyd|robie house|Robie|House|Frank|Lloyd|twa|Flight|Center|Eero|Saarinen|la tourette|sainte marie de la tourette|Sainte|Marie|Tourette',
+    'poster|lithograph|plakat|albers|mucha|lautrec|grasset|morris|wright|ph[äa]nomen|wallpaper|strawberry|peacock|vase|chair|stool|table|bench|cabinet|thonet|hoffmann|sussex|thebes|mackmurdo|bugatti|majorelle|bauhaus|cassandre|alphabet|type|specimen|textile|paimio|secession|lembrée|lorenzaccio|sagot|vuillard|bonnard|werkstätte|book jacket|furniture|moser|salk|fallingwater|pantheon|farnsworth|savoye|ronchamp|kahn|notre-dame-du-haut|notre dame du haut|Notre|Dame|Haut|Corbusier|tugendhat|Villa|Tugendhat|Ludwig|Mies|Rohe|neue nationalgalerie|new national gallery|Neue|Nationalgalerie|Ludwig|Mies|Rohe|villa mairea|mairea|Villa|Mairea|Alvar|Aalto|kimbell|Kimbell|Museum|Louis|exeter|Phillips|Exeter|Academy|Library|Louis|crown hall|Crown|Hall|seagram|Seagram|Building|guggenheim|Solomon|Guggenheim|Frank|Lloyd|robie house|Robie|House|Frank|Lloyd|twa|Flight|Center|Eero|Saarinen|la tourette|sainte marie de la tourette|Sainte|Marie|Tourette|unit[eé] d.habitation|cite radieuse|cité radieuse|Unité|Habitation|schr[oö]der|rietveld|Schröder|Gerrit|Rietveld|einstein|Einstein|Tower|Erich|Mendelsohn|stockholm public library|stadsbibliotek|Stockholm|Public|Gunnar|Asplund|villa m[uü]ller|muller house|Müller|Adolf|Loos|stahl house|case study house 22|case study house no.? 22|Stahl|Pierre|Koenig',
     re.I,
 )
 
