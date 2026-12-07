@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T04:15:40Z",
+  "generated": "2026-12-07T13:26:17Z",
   "intervalSeconds": 180,
   "noCorsHosts": [
     "openaccess-cdn.clevelandart.org"
@@ -539,9 +539,9 @@
     },
     {
       "id": "va-O115054",
-      "title": "Schröder House",
-      "maker": "Gerrit Rietveld",
-      "year": "1924",
+      "title": "'Crate' chair",
+      "maker": "Rietveld, Gerrit Thomas",
+      "year": "1934",
       "medium": "Armchair",
       "source": "Victoria and Albert Museum",
       "sourceId": "O115054",
@@ -550,7 +550,7 @@
       "imageHi": "https://framemark.vam.ac.uk/collections/2006AM9672/full/!1920,/0/default.jpg",
       "license": "V&A, non-commercial with attribution",
       "credit": "'Crate' chair. Rietveld, Gerrit Thomas. Victoria and Albert Museum, O115054.",
-      "intro": "里特維爾德的施羅德住宅。原色板塊與線條把住宅做成可以走動的構成主義繪畫。",
+      "intro": "'Crate' chair。Rietveld, Gerrit Thomas。維多利亞與阿爾伯特博物館館藏。",
       "tags": [
         "vam",
         "armchair"
