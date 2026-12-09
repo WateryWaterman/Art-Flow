@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T13:26:17Z",
+  "updated": "2026-12-09T04:13:11Z",
   "works": [
     {
       "id": "commons-175835017",
@@ -3788,6 +3788,666 @@
       "license": "Public domain",
       "credit": "Case Study House No. 22.JPG. Ovs at English Wikipedia. Public domain.",
       "intro": "科尼希的史塔爾住宅。玻璃盒子懸在洛杉磯夜景之上，是加州現代主義最清楚的一張構圖。",
+      "tags": [
+        "commons"
+      ]
+    },
+    {
+      "id": "cma-144917",
+      "title": "Covered Box",
+      "maker": "Louis Comfort Tiffany (American, 1848–1933), Tiffany Glass & Decorating Company (America, New York, 1892–1902)",
+      "year": "1898–1901",
+      "medium": "Favrile glass, enamel on copper",
+      "source": "Cleveland Museum of Art",
+      "sourceId": "144917",
+      "sourceUrl": "https://clevelandart.org/art/1970.127",
+      "image": "https://openaccess-cdn.clevelandart.org/1970.127/1970.127_print.jpg",
+      "imageHi": "https://openaccess-cdn.clevelandart.org/1970.127/1970.127_print.jpg",
+      "license": "CC0",
+      "credit": "Covered Box, 1898–1901. Louis Comfort Tiffany (American, 1848–1933), Tiffany Glass & Decorating Company (America, New York, 1892–1902). Favrile glass, enamel on copper; diameter: 13.1 cm (5 3/16 in.). The Cleveland Museum of Art, Gift of William Ellery Greene, 1970.127",
+      "intro": "By 1900 Tiffany had expanded his empire by increasing the firm’s production of “fancy goods,” including inkstands, candlesticks, clocks, small boxes, desk sets, tea screens, and other functional objects. Along with the array of artistic glass designs from his factory in Corona, Queens, works in ceramic, bronze, other metals, and even jewelry abounded. These smaller, more affordable luxury items were designed with as much thought to artistry as the great stained glass windows and lamps through which the firm enjoyed unrivaled success.",
+      "tags": [
+        "cleveland",
+        "glass"
+      ]
+    },
+    {
+      "id": "cma-144918",
+      "title": "Box",
+      "maker": "Louis Comfort Tiffany (American, 1848–1933), Tiffany Glass & Decorating Company (America, New York, 1892–1902)",
+      "year": "1898–1901",
+      "medium": "Favrile glass",
+      "source": "Cleveland Museum of Art",
+      "sourceId": "144918",
+      "sourceUrl": "https://clevelandart.org/art/1970.127.a",
+      "image": "https://openaccess-cdn.clevelandart.org/1970.127.a/1970.127.a_print.jpg",
+      "imageHi": "https://openaccess-cdn.clevelandart.org/1970.127.a/1970.127.a_print.jpg",
+      "license": "CC0",
+      "credit": "Box, 1898–1901. Louis Comfort Tiffany (American, 1848–1933), Tiffany Glass & Decorating Company (America, New York, 1892–1902). Favrile glass; diameter: 13.1 cm (5 3/16 in.). The Cleveland Museum of Art, Gift of William Ellery Greene, 1970.127.a",
+      "intro": "By 1900 Tiffany had expanded his empire by increasing the firm’s production of “fancy goods,” including inkstands, candlesticks, clocks, small boxes, desk sets, tea screens, and other functional objects. Along with the array of artistic glass designs from his factory in Corona, Queens, works in ceramic, bronze, other metals, and even jewelry abounded. These smaller, more affordable luxury items were designed with as much thought to artistry as the great stained glass windows and lamps through which the firm enjoyed unrivaled success.",
+      "tags": [
+        "cleveland",
+        "glass"
+      ]
+    },
+    {
+      "id": "cma-107203",
+      "title": "Guy and Mealy, in \"Paris qui Marche\"",
+      "maker": "Henri de Toulouse-Lautrec (French, 1864–1901)",
+      "year": "1898",
+      "medium": "lithograph",
+      "source": "Cleveland Museum of Art",
+      "sourceId": "107203",
+      "sourceUrl": "https://clevelandart.org/art/1925.1199",
+      "image": "https://openaccess-cdn.clevelandart.org/1925.1199/1925.1199_print.jpg",
+      "imageHi": "https://openaccess-cdn.clevelandart.org/1925.1199/1925.1199_print.jpg",
+      "license": "CC0",
+      "credit": "Guy and Mealy, in \"Paris qui Marche\", 1898. Henri de Toulouse-Lautrec (French, 1864–1901). Lithograph. The Cleveland Museum of Art, Gift of Ralph King, 1925.1199",
+      "intro": "Guy and Mealy, in \"Paris qui Marche\"（1898）。克利夫蘭藝術博物館開放典藏。",
+      "tags": [
+        "cleveland",
+        "print"
+      ]
+    },
+    {
+      "id": "cma-107206",
+      "title": "Ida Heath at the Bar",
+      "maker": "Henri de Toulouse-Lautrec (French, 1864–1901)",
+      "year": "1894",
+      "medium": "lithograph",
+      "source": "Cleveland Museum of Art",
+      "sourceId": "107206",
+      "sourceUrl": "https://clevelandart.org/art/1925.1200",
+      "image": "https://openaccess-cdn.clevelandart.org/1925.1200/1925.1200_print.jpg",
+      "imageHi": "https://openaccess-cdn.clevelandart.org/1925.1200/1925.1200_print.jpg",
+      "license": "CC0",
+      "credit": "Ida Heath at the Bar, 1894. Henri de Toulouse-Lautrec (French, 1864–1901). Lithograph. The Cleveland Museum of Art, Gift of Ralph King, 1925.1200",
+      "intro": "Ida Heath at the Bar（1894）。克利夫蘭藝術博物館開放典藏。",
+      "tags": [
+        "cleveland",
+        "print"
+      ]
+    },
+    {
+      "id": "cma-124709",
+      "title": "Compagnie Française des Chocolate et des Thés",
+      "maker": "Théophile Alexandre Steinlen (Swiss, 1859–1923)",
+      "year": "1895",
+      "medium": "lithograph",
+      "source": "Cleveland Museum of Art",
+      "sourceId": "124709",
+      "sourceUrl": "https://clevelandart.org/art/1946.194",
+      "image": "https://openaccess-cdn.clevelandart.org/1946.194/1946.194_print.jpg",
+      "imageHi": "https://openaccess-cdn.clevelandart.org/1946.194/1946.194_print.jpg",
+      "license": "CC0",
+      "credit": "Compagnie Française des Chocolate et des Thés, 1895. Théophile Alexandre Steinlen (Swiss, 1859–1923). Lithograph; sheet: 30.7 x 23.2 cm (12 1/16 x 9 1/8 in.). The Cleveland Museum of Art, Gift of The Print Club of Cleveland, 1946.194",
+      "intro": "Compagnie Française des Chocolate et des Thés（1895）。克利夫蘭藝術博物館開放典藏。",
+      "tags": [
+        "cleveland",
+        "print"
+      ]
+    },
+    {
+      "id": "cma-124711",
+      "title": "Hellé - Opéra en 4 actes",
+      "maker": "Théophile Alexandre Steinlen (Swiss, 1859–1923)",
+      "year": "1896",
+      "medium": "lithograph",
+      "source": "Cleveland Museum of Art",
+      "sourceId": "124711",
+      "sourceUrl": "https://clevelandart.org/art/1946.195",
+      "image": "https://openaccess-cdn.clevelandart.org/1946.195/1946.195_print.jpg",
+      "imageHi": "https://openaccess-cdn.clevelandart.org/1946.195/1946.195_print.jpg",
+      "license": "CC0",
+      "credit": "Hellé - Opéra en 4 actes, 1896. Théophile Alexandre Steinlen (Swiss, 1859–1923). Lithograph. The Cleveland Museum of Art, Gift of The Print Club of Cleveland, 1946.195",
+      "intro": "Hellé - Opéra en 4 actes（1896）。克利夫蘭藝術博物館開放典藏。",
+      "tags": [
+        "cleveland",
+        "print"
+      ]
+    },
+    {
+      "id": "cma-125923",
+      "title": "Avenue du Bois de Boulogne",
+      "maker": "Pierre Bonnard (French, 1867–1947), Published by Ambroise Vollard; Printed by Auguste Clot",
+      "year": "1899",
+      "medium": "lithograph",
+      "source": "Cleveland Museum of Art",
+      "sourceId": "125923",
+      "sourceUrl": "https://clevelandart.org/art/1948.156.2",
+      "image": "https://openaccess-cdn.clevelandart.org/1948.156.2/1948.156.2_print.jpg",
+      "imageHi": "https://openaccess-cdn.clevelandart.org/1948.156.2/1948.156.2_print.jpg",
+      "license": "CC0",
+      "credit": "Some Scenes of Parisian Life: Avenue du Bois de Boulogne, 1899. Pierre Bonnard (French, 1867–1947), Published by Ambroise Vollard; Printed by Auguste Clot. Lithograph; sheet: 41.4 x 53.2 cm (16 5/16 x 20 15/16 in.); image: 31 x 46 cm (12 3/16 x 18 1/8 in.). The Cleveland Museum of Art, Gift of the Hanna Fund, 1948.156.2",
+      "intro": "This suite of color lithographs collected Pierre Bonnard’s observations of city life, ranging from animated street scenes to distant observations glimpsed from the artist’s Montmartre studio window. Rather than memorializing the famous monuments of Paris, Bonnard preferred to depict small neighborhood scenes populated by urbanites shopping and strolling and by vendors selling their wares. The setting for one of the prints is the second-largest public park in Paris, the Bois de Boulogne, which was a popular place for families to relax, stroll, and enjoy carriage rides around the lakes. Two prints are nocturnal scenes in which gaslight emanating from shop windows is reflected on the wet streets, creating passages of bright yellow in the otherwise dark compositions. Bonnard’s favorite subjects, such as the Parisienne—a young, fashionable, modern woman—as well as children and dogs, appear repeatedly throughout the prints in the suite.",
+      "tags": [
+        "cleveland",
+        "print"
+      ]
+    },
+    {
+      "id": "cma-125924",
+      "title": "Street Corner",
+      "maker": "Pierre Bonnard (French, 1867–1947), Published by Ambroise Vollard; Printed by Auguste Clot",
+      "year": "1899",
+      "medium": "lithograph",
+      "source": "Cleveland Museum of Art",
+      "sourceId": "125924",
+      "sourceUrl": "https://clevelandart.org/art/1948.156.3",
+      "image": "https://openaccess-cdn.clevelandart.org/1948.156.3/1948.156.3_print.jpg",
+      "imageHi": "https://openaccess-cdn.clevelandart.org/1948.156.3/1948.156.3_print.jpg",
+      "license": "CC0",
+      "credit": "Some Scenes of Parisian Life: Street Corner, 1899. Pierre Bonnard (French, 1867–1947), Published by Ambroise Vollard; Printed by Auguste Clot. Lithograph; sheet: 40.6 x 53.3 cm (16 x 21 in.); image: 27 x 35.5 cm (10 5/8 x 14 in.). The Cleveland Museum of Art, Gift of the Hanna Fund, 1948.156.3",
+      "intro": "This suite of color lithographs collected Pierre Bonnard’s observations of city life, ranging from animated street scenes to distant observations glimpsed from the artist’s Montmartre studio window. Rather than memorializing the famous monuments of Paris, Bonnard preferred to depict small neighborhood scenes populated by urbanites shopping and strolling and by vendors selling their wares. The setting for one of the prints is the second-largest public park in Paris, the Bois de Boulogne, which was a popular place for families to relax, stroll, and enjoy carriage rides around the lakes. Two prints are nocturnal scenes in which gaslight emanating from shop windows is reflected on the wet streets, creating passages of bright yellow in the otherwise dark compositions. Bonnard’s favorite subjects, such as the Parisienne—a young, fashionable, modern woman—as well as children and dogs, appear repeatedly throughout the prints in the suite.",
+      "tags": [
+        "cleveland",
+        "print"
+      ]
+    },
+    {
+      "id": "cma-129161",
+      "title": "Landscapes and Interiors",
+      "maker": "Édouard Vuillard (French, 1868–1940)",
+      "year": "1899",
+      "medium": "lithograph",
+      "source": "Cleveland Museum of Art",
+      "sourceId": "129161",
+      "sourceUrl": "https://clevelandart.org/art/1951.65",
+      "image": "https://openaccess-cdn.clevelandart.org/1951.65/1951.65_print.jpg",
+      "imageHi": "https://openaccess-cdn.clevelandart.org/1951.65/1951.65_print.jpg",
+      "license": "CC0",
+      "credit": "Landscapes and Interiors, 1899. Édouard Vuillard (French, 1868–1940). Lithograph. The Cleveland Museum of Art, Gift of the Hanna Fund, 1951.65",
+      "intro": "Landscapes and Interiors（1899）。克利夫蘭藝術博物館開放典藏。",
+      "tags": [
+        "cleveland",
+        "print"
+      ]
+    },
+    {
+      "id": "cma-129162",
+      "title": "Cover",
+      "maker": "Édouard Vuillard (French, 1868–1940)",
+      "year": "1899",
+      "medium": "lithograph",
+      "source": "Cleveland Museum of Art",
+      "sourceId": "129162",
+      "sourceUrl": "https://clevelandart.org/art/1951.65.1",
+      "image": "https://openaccess-cdn.clevelandart.org/1951.65.1/1951.65.1_print.jpg",
+      "imageHi": "https://openaccess-cdn.clevelandart.org/1951.65.1/1951.65.1_print.jpg",
+      "license": "CC0",
+      "credit": "Landscapes and Interiors: Cover, 1899. Édouard Vuillard (French, 1868–1940). Lithograph; sheet: 59 x 44.4 cm (23 1/4 x 17 1/2 in.). The Cleveland Museum of Art, Gift of the Hanna Fund, 1951.65.1",
+      "intro": "As in Vuillard’s other work, family, friends, and homelife inspire his emotionally resonant prints. The artist weaves his figures into each setting, establishing an intimate relationship between sitters and locale while expressing a range of feelings, from calm to melancholy to nostalgia. Here, two women relax in a snug interior: one, dressed in white and accompanied by a small dog, reads a green-covered book at the left, while another (almost camouflaged in her surroundings) studies a fine print at the lower right. The barely distinguishable text across the surface of this lithograph reads Douze lithographies en couleurs // Edouard Vuillard // editíés par Vollard // 6 rue Lafitte (Twelve color lithographs // Edouard Vuillard // published by [Amboise] Vollard // 6 rue Lafitte).",
+      "tags": [
+        "cleveland",
+        "print"
+      ]
+    },
+    {
+      "id": "cma-148901",
+      "title": "Ilsee, Princesse de Tripoli",
+      "maker": "Alphonse Mucha (Czech, 1860–1939), by Robert de Lfers, published by H. Piazza",
+      "year": "1897",
+      "medium": "color lithograph",
+      "source": "Cleveland Museum of Art",
+      "sourceId": "148901",
+      "sourceUrl": "https://clevelandart.org/art/1977.1018",
+      "image": "https://openaccess-cdn.clevelandart.org/1977.1018/1977.1018_print.jpg",
+      "imageHi": "https://openaccess-cdn.clevelandart.org/1977.1018/1977.1018_print.jpg",
+      "license": "CC0",
+      "credit": "Ilsee, Princesse de Tripoli, 1897. Alphonse Mucha (Czech, 1860–1939), by Robert de Lfers, published by H. Piazza. Color lithograph; sheet: 32 x 50 cm (12 5/8 x 19 11/16 in.); image: 20.1 x 14.9 cm (7 15/16 x 5 7/8 in.). The Cleveland Museum of Art, The Harold T. Clark Educational Extension Fund, 1977.1018",
+      "intro": "Ilsee, Princesse de Tripoli（1897）。克利夫蘭藝術博物館開放典藏。",
+      "tags": [
+        "cleveland",
+        "print"
+      ]
+    },
+    {
+      "id": "cma-153489",
+      "title": "Olympia Montagne Russes",
+      "maker": "Jules Chéret (French, 1836–1932)",
+      "year": "1892",
+      "medium": "color lithograph",
+      "source": "Cleveland Museum of Art",
+      "sourceId": "153489",
+      "sourceUrl": "https://clevelandart.org/art/1987.1063",
+      "image": "https://openaccess-cdn.clevelandart.org/1987.1063/1987.1063_print.jpg",
+      "imageHi": "https://openaccess-cdn.clevelandart.org/1987.1063/1987.1063_print.jpg",
+      "license": "CC0",
+      "credit": "Olympia Montagne Russes, 1892. Jules Chéret (French, 1836–1932). Color lithograph; framed: 124.8 x 90.2 cm (49 1/8 x 35 1/2 in.). The Cleveland Museum of Art, Gift of Mrs. Henry Trenkamp Jr., 1987.1063",
+      "intro": "Olympia Montagne Russes（1892）。克利夫蘭藝術博物館開放典藏。",
+      "tags": [
+        "cleveland",
+        "print"
+      ]
+    },
+    {
+      "id": "cma-153490",
+      "title": "Pastilles Poncelet",
+      "maker": "Jules Chéret (French, 1836–1932)",
+      "year": "1896",
+      "medium": "color lithograph",
+      "source": "Cleveland Museum of Art",
+      "sourceId": "153490",
+      "sourceUrl": "https://clevelandart.org/art/1987.1064",
+      "image": "https://openaccess-cdn.clevelandart.org/1987.1064/1987.1064_print.jpg",
+      "imageHi": "https://openaccess-cdn.clevelandart.org/1987.1064/1987.1064_print.jpg",
+      "license": "CC0",
+      "credit": "Pastilles Poncelet, 1896. Jules Chéret (French, 1836–1932). Color lithograph; framed: 127.3 x 92.4 cm (50 1/8 x 36 3/8 in.). The Cleveland Museum of Art, Gift of Mrs. Henry Trenkamp Jr., 1987.1064",
+      "intro": "Pastilles Poncelet（1896）。克利夫蘭藝術博物館開放典藏。",
+      "tags": [
+        "cleveland",
+        "print"
+      ]
+    },
+    {
+      "id": "cma-163828",
+      "title": "\"An Alphabet:\" Cover",
+      "maker": "William Nicholson (British, 1872–1949), William Heinemann",
+      "year": "published October 1897 (post-dated 1899)",
+      "medium": "lithograph",
+      "source": "Cleveland Museum of Art",
+      "sourceId": "163828",
+      "sourceUrl": "https://clevelandart.org/art/2005.229",
+      "image": "https://openaccess-cdn.clevelandart.org/2005.229/2005.229_print.jpg",
+      "imageHi": "https://openaccess-cdn.clevelandart.org/2005.229/2005.229_print.jpg",
+      "license": "CC0",
+      "credit": "\"An Alphabet:\" Cover, published October 1897 (post-dated 1899). William Nicholson (British, 1872–1949), William Heinemann. Lithograph; book: 31.3 x 25.8 cm (12 5/16 x 10 3/16 in.). The Cleveland Museum of Art, Gift of John Bonebrake, 2005.229",
+      "intro": "\"An Alphabet:\" Cover（published October 1897 (post-dated 1899)）。克利夫蘭藝術博物館開放典藏。",
+      "tags": [
+        "cleveland",
+        "print"
+      ]
+    },
+    {
+      "id": "cma-168002",
+      "title": "Masters of the Poster: Poster for Exhibition of Artistic Posters of Wilhelm Söborg",
+      "maker": "Paul Gustav Fischer (Danish, 1860–1934), Soborg, Copenhagen",
+      "year": "c. 1895",
+      "medium": "color lithograph",
+      "source": "Cleveland Museum of Art",
+      "sourceId": "168002",
+      "sourceUrl": "https://clevelandart.org/art/2009.581",
+      "image": "https://openaccess-cdn.clevelandart.org/2009.581/2009.581_print.jpg",
+      "imageHi": "https://openaccess-cdn.clevelandart.org/2009.581/2009.581_print.jpg",
+      "license": "CC0",
+      "credit": "Masters of the Poster: Poster for Exhibition of Artistic Posters of Wilhelm Söborg , c. 1895. Paul Gustav Fischer (Danish, 1860–1934), Soborg, Copenhagen. Color lithograph; sheet: 39.9 x 28.9 cm (15 11/16 x 11 3/8 in.); image: 27.6 x 20 cm (10 7/8 x 7 7/8 in.). The Cleveland Museum of Art, Gift of John Bonebrake, 2009.581",
+      "intro": "Masters of the Poster: Poster for Exhibition of Artistic Posters of Wilhelm Söborg （c. 1895）。克利夫蘭藝術博物館開放典藏。",
+      "tags": [
+        "cleveland",
+        "print"
+      ]
+    },
+    {
+      "id": "cma-168953",
+      "title": "An Alphabet: B is for Beggar",
+      "maker": "William Nicholson (British, 1872–1949)",
+      "year": "1897",
+      "medium": "color lithograph",
+      "source": "Cleveland Museum of Art",
+      "sourceId": "168953",
+      "sourceUrl": "https://clevelandart.org/art/2010.628",
+      "image": "https://openaccess-cdn.clevelandart.org/2010.628/2010.628_print.jpg",
+      "imageHi": "https://openaccess-cdn.clevelandart.org/2010.628/2010.628_print.jpg",
+      "license": "CC0",
+      "credit": "An Alphabet: B is for Beggar, 1897. William Nicholson (British, 1872–1949). Color lithograph; sheet: 30.7 x 24 cm (12 1/16 x 9 7/16 in.); image: 24.6 x 19.9 cm (9 11/16 x 7 13/16 in.). The Cleveland Museum of Art, Gift of John Bonebrake, 2010.628",
+      "intro": "Nicholson, like so many European and American artists at the time, was influenced by the nontraditional aspects of Japanese art. As in ukiyo-e, Japanese color woodcuts, Nicholson used a limited color scheme and simplified forms, silhouetting his subjects on solid backgrounds that flatten space. An Alphabet was the first of several sets of prints Nicholson made for the publisher William Heinemann, who was not solely motivated by profit; he found books a source of intellectual pleasure and, as a cultured man with cosmopolitan tastes, appreciated Nicholson’s bold and witty designs. Nicholson cut woodblocks for the images that were first issued in a small edition of hand-colored woodcuts. The designs were then published in large editions as color lithographs.",
+      "tags": [
+        "cleveland",
+        "print"
+      ]
+    },
+    {
+      "id": "va-O134354",
+      "title": "Steel Short Chair prototype",
+      "maker": "Breuer, Marcel Lajos",
+      "year": "1932",
+      "medium": "Armchair",
+      "source": "Victoria and Albert Museum",
+      "sourceId": "O134354",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O134354/",
+      "image": "https://framemark.vam.ac.uk/collections/2006AT6362/full/!1920,/0/default.jpg",
+      "imageHi": "https://framemark.vam.ac.uk/collections/2006AT6362/full/!1920,/0/default.jpg",
+      "license": "V&A, non-commercial with attribution",
+      "credit": "Steel Short Chair prototype. Breuer, Marcel Lajos. Victoria and Albert Museum, O134354.",
+      "intro": "Steel Short Chair prototype。Breuer, Marcel Lajos。維多利亞與阿爾伯特博物館館藏。",
+      "tags": [
+        "vam",
+        "armchair"
+      ]
+    },
+    {
+      "id": "va-O176156",
+      "title": "Breuer, Marcel Lajos Chair",
+      "maker": "Breuer, Marcel Lajos",
+      "year": "1936",
+      "medium": "Chair",
+      "source": "Victoria and Albert Museum",
+      "sourceId": "O176156",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O176156/",
+      "image": "https://framemark.vam.ac.uk/collections/2018KW9690/full/!1920,/0/default.jpg",
+      "imageHi": "https://framemark.vam.ac.uk/collections/2018KW9690/full/!1920,/0/default.jpg",
+      "license": "V&A, non-commercial with attribution",
+      "credit": "Breuer, Marcel Lajos Chair. Breuer, Marcel Lajos. Victoria and Albert Museum, O176156.",
+      "intro": "Breuer, Marcel Lajos Chair。Breuer, Marcel Lajos。維多利亞與阿爾伯特博物館館藏。",
+      "tags": [
+        "vam",
+        "chair"
+      ]
+    },
+    {
+      "id": "va-O73086",
+      "title": "Le Nid de l'Aigle [The Eagle's Nest]",
+      "maker": "Majorelle, Louis",
+      "year": "ca. 1900",
+      "medium": "Cabinet",
+      "source": "Victoria and Albert Museum",
+      "sourceId": "O73086",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O73086/",
+      "image": "https://framemark.vam.ac.uk/collections/2025PJ3749/full/!1920,/0/default.jpg",
+      "imageHi": "https://framemark.vam.ac.uk/collections/2025PJ3749/full/!1920,/0/default.jpg",
+      "license": "V&A, non-commercial with attribution",
+      "credit": "Le Nid de l'Aigle [The Eagle's Nest]. Majorelle, Louis. Victoria and Albert Museum, O73086.",
+      "intro": "Le Nid de l'Aigle [The Eagle's Nest]。Majorelle, Louis。維多利亞與阿爾伯特博物館館藏。",
+      "tags": [
+        "vam",
+        "cabinet"
+      ]
+    },
+    {
+      "id": "va-O540217",
+      "title": "The more we are together, the more uncomfortable we'll be",
+      "maker": "Fougasse",
+      "year": "1944",
+      "medium": "Poster",
+      "source": "Victoria and Albert Museum",
+      "sourceId": "O540217",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O540217/",
+      "image": "https://framemark.vam.ac.uk/collections/2014HG8702/full/!1920,/0/default.jpg",
+      "imageHi": "https://framemark.vam.ac.uk/collections/2014HG8702/full/!1920,/0/default.jpg",
+      "license": "V&A, non-commercial with attribution",
+      "credit": "The more we are together, the more uncomfortable we'll be. Fougasse. Victoria and Albert Museum, O540217.",
+      "intro": "The more we are together, the more uncomfortable we'll be。Fougasse。維多利亞與阿爾伯特博物館館藏。",
+      "tags": [
+        "vam",
+        "poster"
+      ]
+    },
+    {
+      "id": "va-O552301",
+      "title": "Modern Chairs",
+      "maker": "Branfield, Peter",
+      "year": "1973",
+      "medium": "Poster",
+      "source": "Victoria and Albert Museum",
+      "sourceId": "O552301",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O552301/",
+      "image": "https://framemark.vam.ac.uk/collections/2014HH1018/full/!1920,/0/default.jpg",
+      "imageHi": "https://framemark.vam.ac.uk/collections/2014HH1018/full/!1920,/0/default.jpg",
+      "license": "V&A, non-commercial with attribution",
+      "credit": "Modern Chairs. Branfield, Peter. Victoria and Albert Museum, O552301.",
+      "intro": "Modern Chairs。Branfield, Peter。維多利亞與阿爾伯特博物館館藏。",
+      "tags": [
+        "vam",
+        "poster"
+      ]
+    },
+    {
+      "id": "va-O59525",
+      "title": "Olbrich, Josef Maria Armchair",
+      "maker": "Olbrich, Josef Maria",
+      "year": "ca. 1898-1899",
+      "medium": "Armchair",
+      "source": "Victoria and Albert Museum",
+      "sourceId": "O59525",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O59525/",
+      "image": "https://framemark.vam.ac.uk/collections/2006AW1200/full/!1920,/0/default.jpg",
+      "imageHi": "https://framemark.vam.ac.uk/collections/2006AW1200/full/!1920,/0/default.jpg",
+      "license": "V&A, non-commercial with attribution",
+      "credit": "Olbrich, Josef Maria Armchair. Olbrich, Josef Maria. Victoria and Albert Museum, O59525.",
+      "intro": "Olbrich, Josef Maria Armchair。Olbrich, Josef Maria。維多利亞與阿爾伯特博物館館藏。",
+      "tags": [
+        "vam",
+        "armchair"
+      ]
+    },
+    {
+      "id": "va-O107447",
+      "title": "Ellwood, G. Montague Cabinet",
+      "maker": "Ellwood, G. Montague",
+      "year": "1903-1905",
+      "medium": "Cabinet",
+      "source": "Victoria and Albert Museum",
+      "sourceId": "O107447",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O107447/",
+      "image": "https://framemark.vam.ac.uk/collections/2017JU2648/full/!1920,/0/default.jpg",
+      "imageHi": "https://framemark.vam.ac.uk/collections/2017JU2648/full/!1920,/0/default.jpg",
+      "license": "V&A, non-commercial with attribution",
+      "credit": "Ellwood, G. Montague Cabinet. Ellwood, G. Montague. Victoria and Albert Museum, O107447.",
+      "intro": "Ellwood, G. Montague Cabinet。Ellwood, G. Montague。維多利亞與阿爾伯特博物館館藏。",
+      "tags": [
+        "vam",
+        "cabinet"
+      ]
+    },
+    {
+      "id": "va-O108869",
+      "title": "Gimson, Ernest William Armchair",
+      "maker": "Gimson, Ernest William",
+      "year": "1875-1900",
+      "medium": "Armchair",
+      "source": "Victoria and Albert Museum",
+      "sourceId": "O108869",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O108869/",
+      "image": "https://framemark.vam.ac.uk/collections/2006AF2843/full/!1920,/0/default.jpg",
+      "imageHi": "https://framemark.vam.ac.uk/collections/2006AF2843/full/!1920,/0/default.jpg",
+      "license": "V&A, non-commercial with attribution",
+      "credit": "Gimson, Ernest William Armchair. Gimson, Ernest William. Victoria and Albert Museum, O108869.",
+      "intro": "Gimson, Ernest William Armchair。Gimson, Ernest William。維多利亞與阿爾伯特博物館館藏。",
+      "tags": [
+        "vam",
+        "armchair"
+      ]
+    },
+    {
+      "id": "va-O112468",
+      "title": "Bigaux, Louis Chair",
+      "maker": "Bigaux, Louis",
+      "year": "ca. 1900",
+      "medium": "Chair",
+      "source": "Victoria and Albert Museum",
+      "sourceId": "O112468",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O112468/",
+      "image": "https://framemark.vam.ac.uk/collections/2006BF8632/full/!1920,/0/default.jpg",
+      "imageHi": "https://framemark.vam.ac.uk/collections/2006BF8632/full/!1920,/0/default.jpg",
+      "license": "V&A, non-commercial with attribution",
+      "credit": "Bigaux, Louis Chair. Bigaux, Louis. Victoria and Albert Museum, O112468.",
+      "intro": "Bigaux, Louis Chair。Bigaux, Louis。維多利亞與阿爾伯特博物館館藏。",
+      "tags": [
+        "vam",
+        "chair"
+      ]
+    },
+    {
+      "id": "va-O116634",
+      "title": "MT8",
+      "maker": "Wagenfeld, Wilhelm",
+      "year": "ca. 1924",
+      "medium": "Table lamp",
+      "source": "Victoria and Albert Museum",
+      "sourceId": "O116634",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O116634/",
+      "image": "https://framemark.vam.ac.uk/collections/2021MW0015/full/!1920,/0/default.jpg",
+      "imageHi": "https://framemark.vam.ac.uk/collections/2021MW0015/full/!1920,/0/default.jpg",
+      "license": "V&A, non-commercial with attribution",
+      "credit": "MT8. Wagenfeld, Wilhelm. Victoria and Albert Museum, O116634.",
+      "intro": "MT8。Wagenfeld, Wilhelm。維多利亞與阿爾伯特博物館館藏。",
+      "tags": [
+        "vam",
+        "table-lamp"
+      ]
+    },
+    {
+      "id": "va-O118872",
+      "title": "Punnett, E. G. Armchair",
+      "maker": "Punnett, E. G.",
+      "year": "1901",
+      "medium": "Armchair",
+      "source": "Victoria and Albert Museum",
+      "sourceId": "O118872",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O118872/",
+      "image": "https://framemark.vam.ac.uk/collections/2006BA1188/full/!1920,/0/default.jpg",
+      "imageHi": "https://framemark.vam.ac.uk/collections/2006BA1188/full/!1920,/0/default.jpg",
+      "license": "V&A, non-commercial with attribution",
+      "credit": "Punnett, E. G. Armchair. Punnett, E. G.. Victoria and Albert Museum, O118872.",
+      "intro": "Punnett, E. G. Armchair。Punnett, E. G.。維多利亞與阿爾伯特博物館館藏。",
+      "tags": [
+        "vam",
+        "armchair"
+      ]
+    },
+    {
+      "id": "va-O120888",
+      "title": "Dell-Lampe Type K",
+      "maker": "Dell, Christian",
+      "year": "ca. 1929",
+      "medium": "Desk lamp",
+      "source": "Victoria and Albert Museum",
+      "sourceId": "O120888",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O120888/",
+      "image": "https://framemark.vam.ac.uk/collections/2006AF3852/full/!1920,/0/default.jpg",
+      "imageHi": "https://framemark.vam.ac.uk/collections/2006AF3852/full/!1920,/0/default.jpg",
+      "license": "V&A, non-commercial with attribution",
+      "credit": "Dell-Lampe Type K. Dell, Christian. Victoria and Albert Museum, O120888.",
+      "intro": "Dell-Lampe Type K。Dell, Christian。維多利亞與阿爾伯特博物館館藏。",
+      "tags": [
+        "vam",
+        "desk-lamp"
+      ]
+    },
+    {
+      "id": "va-O121411",
+      "title": "Le Corbusier Armchair",
+      "maker": "Le Corbusier",
+      "year": "1929",
+      "medium": "Armchair",
+      "source": "Victoria and Albert Museum",
+      "sourceId": "O121411",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O121411/",
+      "image": "https://framemark.vam.ac.uk/collections/2006AA8317/full/!1920,/0/default.jpg",
+      "imageHi": "https://framemark.vam.ac.uk/collections/2006AA8317/full/!1920,/0/default.jpg",
+      "license": "V&A, non-commercial with attribution",
+      "credit": "Le Corbusier Armchair. Le Corbusier. Victoria and Albert Museum, O121411.",
+      "intro": "Le Corbusier Armchair。Le Corbusier。維多利亞與阿爾伯特博物館館藏。",
+      "tags": [
+        "vam",
+        "armchair"
+      ]
+    },
+    {
+      "id": "va-O122238",
+      "title": "Fauteuil pivotant",
+      "maker": "Perriand, Charlotte",
+      "year": "1927",
+      "medium": "Armchair",
+      "source": "Victoria and Albert Museum",
+      "sourceId": "O122238",
+      "sourceUrl": "https://collections.vam.ac.uk/item/O122238/",
+      "image": "https://framemark.vam.ac.uk/collections/2006AB1583/full/!1920,/0/default.jpg",
+      "imageHi": "https://framemark.vam.ac.uk/collections/2006AB1583/full/!1920,/0/default.jpg",
+      "license": "V&A, non-commercial with attribution",
+      "credit": "Fauteuil pivotant. Perriand, Charlotte. Victoria and Albert Museum, O122238.",
+      "intro": "Fauteuil pivotant。Perriand, Charlotte。維多利亞與阿爾伯特博物館館藏。",
+      "tags": [
+        "vam",
+        "armchair"
+      ]
+    },
+    {
+      "id": "commons-73138086",
+      "title": "Schröder House",
+      "maker": "Gerrit Rietveld",
+      "year": "1924",
+      "medium": "Photograph",
+      "source": "Wikimedia Commons",
+      "sourceId": "73138086",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Exterieur_Rietveld_Schroderhuis_in_Utrecht,_Bestanddeelnr_933-9354.jpg",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Exterieur_Rietveld_Schroderhuis_in_Utrecht%2C_Bestanddeelnr_933-9354.jpg?width=1920",
+      "imageHi": "https://commons.wikimedia.org/wiki/Special:FilePath/Exterieur_Rietveld_Schroderhuis_in_Utrecht%2C_Bestanddeelnr_933-9354.jpg?width=1920",
+      "license": "CC0",
+      "credit": "Exterieur Rietveld Schroderhuis in Utrecht, Bestanddeelnr 933-9354.jpg. Bart Molendijk / Anefo. CC0.",
+      "intro": "里特維爾德的施羅德住宅。原色板塊與線條把住宅做成可以走動的構成主義繪畫。",
+      "tags": [
+        "commons"
+      ]
+    },
+    {
+      "id": "commons-12022524",
+      "title": "Glass House",
+      "maker": "Philip Johnson",
+      "year": "1949",
+      "medium": "Photograph",
+      "source": "Wikimedia Commons",
+      "sourceId": "12022524",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Glass_House_2006.jpg",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Glass_House_2006.jpg?width=1920",
+      "imageHi": "https://commons.wikimedia.org/wiki/Special:FilePath/Glass_House_2006.jpg?width=1920",
+      "license": "Public domain",
+      "credit": "Glass House 2006.jpg. Carol M. Highsmith. Public domain.",
+      "intro": "菲利普·約翰遜的玻璃屋。完全透明的長方體把風景當成牆。",
+      "tags": [
+        "commons"
+      ]
+    },
+    {
+      "id": "commons-57252847",
+      "title": "Eames House",
+      "maker": "Charles and Ray Eames",
+      "year": "1949",
+      "medium": "Photograph",
+      "source": "Wikimedia Commons",
+      "sourceId": "57252847",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eames-House-Case-Study-House-No-8-Pacific-Palisades-California-04-2014a.jpg",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Eames-House-Case-Study-House-No-8-Pacific-Palisades-California-04-2014a.jpg?width=1920",
+      "imageHi": "https://commons.wikimedia.org/wiki/Special:FilePath/Eames-House-Case-Study-House-No-8-Pacific-Palisades-California-04-2014a.jpg?width=1920",
+      "license": "CC BY-SA 4.0",
+      "credit": "Eames-House-Case-Study-House-No-8-Pacific-Palisades-California-04-2014a.jpg. Gunnar Klack. CC BY-SA 4.0.",
+      "intro": "伊姆斯夫婦的住宅與工作室。彩鋼與玻璃的拼合，把工業構件做成居住的節奏。",
+      "tags": [
+        "commons"
+      ]
+    },
+    {
+      "id": "commons-115520975",
+      "title": "Villa Cavrois",
+      "maker": "Robert Mallet-Stevens",
+      "year": "1932",
+      "medium": "Photograph",
+      "source": "Wikimedia Commons",
+      "sourceId": "115520975",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Croix_villa_cavrois_SE.jpg",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Croix_villa_cavrois_SE.jpg?width=1920",
+      "imageHi": "https://commons.wikimedia.org/wiki/Special:FilePath/Croix_villa_cavrois_SE.jpg?width=1920",
+      "license": "CC BY-SA 4.0",
+      "credit": "Croix villa cavrois SE.jpg. Velvet. CC BY-SA 4.0.",
+      "intro": "馬萊-史蒂文斯的卡弗魯瓦莊園。橙色磚與長水平窗，把現代主義做成一座對稱的莊園。",
+      "tags": [
+        "commons"
+      ]
+    },
+    {
+      "id": "commons-106491767",
+      "title": "Maison de Verre",
+      "maker": "Pierre Chareau",
+      "year": "1932",
+      "medium": "Photograph",
+      "source": "Wikimedia Commons",
+      "sourceId": "106491767",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Maison_de_verre_-_01.jpg",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Belgique_-_Bruxelles_-_Maison_de_verre_-_01.jpg?width=1920",
+      "imageHi": "https://commons.wikimedia.org/wiki/Special:FilePath/Belgique_-_Bruxelles_-_Maison_de_verre_-_01.jpg?width=1920",
+      "license": "CC BY-SA 4.0",
+      "credit": "Belgique - Bruxelles - Maison de verre - 01.jpg. EmDee. CC BY-SA 4.0.",
+      "intro": "沙羅的玻璃之家。玻璃磚牆把巴黎宅院做成發光的盒子。",
       "tags": [
         "commons"
       ]
