@@ -23,82 +23,57 @@ NO_CORS_HOSTS = [
 ]
 
 CMA_PINNED = [
-    '144917',  # Covered Box
-    '144918',  # Box
-    '107203',  # Guy and Mealy, in "Paris qui Marche"
-    '107206',  # Ida Heath at the Bar
-    '124709',  # Compagnie Française des Chocolate et des Thés
-    '124711',  # Hellé - Opéra en 4 actes
-    '125923',  # Avenue du Bois de Boulogne
-    '125924',  # Street Corner
-    '129161',  # Landscapes and Interiors
-    '129162',  # Cover
-    '148901',  # Ilsee, Princesse de Tripoli
-    '153489',  # Olympia Montagne Russes
-    '153490',  # Pastilles Poncelet
-    '163828',  # "An Alphabet:" Cover
-    '168002',  # Masters of the Poster: Poster for Exhibition of Artistic Posters of Wilhelm Söborg
-    '168953',  # An Alphabet: B is for Beggar
+    '144919',  # Cover for a Box
+    '160037',  # Nautilus Reading Lamp
+    '107207',  # The Irish and American Bar, Rue Royale
+    '107208',  # Miss Loïe Fuller
+    '124712',  # The Culprit
+    '125925',  # Houses in the Courtyard
+    '125926',  # Street Scene from Above
+    '126680',  # A Woman Passing By
+    '129164',  # The Pastry Shop
+    '129165',  # The Cook
+    '153491',  # Musée Grévin, Black Magic
+    '157056',  # The Dance
+    '168954',  # An Alphabet: D is for Dandy
+    '169669',  # The question is, not whether...
+    '169670',  # Help! My cutlet's being stolen!
+    '170057',  # An Almanac of Twelve Sports: Boxing
+    '312102',  # Morphine Addict
+    '79235',  # Blind Man's Bluff
 ]
 
 VAM_PINNED = [
-    'O134354',  # Steel Short Chair prototype
-    'O176156',  # Breuer, Marcel Lajos Chair
-    'O73086',  # Le Nid de l'Aigle [The Eagle's Nest]
-    'O540217',  # The more we are together, the more uncomfortable we'll be
-    'O552301',  # Modern Chairs
-    'O59525',  # Olbrich, Josef Maria Armchair
-    'O107447',  # Ellwood, G. Montague Cabinet
-    'O108869',  # Gimson, Ernest William Armchair
-    'O112468',  # Bigaux, Louis Chair
-    'O116634',  # MT8
-    'O118872',  # Punnett, E. G. Armchair
-    'O120888',  # Dell-Lampe Type K
-    'O121411',  # Le Corbusier Armchair
-    'O122238',  # Fauteuil pivotant
+    'O22774',  # Long Chair
+    'O371753',  # Breuer, Marcel Lajos Wassily chair, armchair
+    'O122265',  # Model ST14
+    'O124367',  # Charpentier, Alexandre-Louis-Marie Door furniture
+    'O124431',  # Furniture Mount
+    'O1264771',  # Joan's chair
+    'O128679',  # Callaghan, William Astronomer's chair
+    'O129263',  # Coates, Wells OBE Desk
+    'O129264',  # MR20 Armchair
+    'O130050',  # Pritchard, John Craven Cabinet
+    'O130182',  # Dining chair, model SF/SC
+    'O130191',  # Summers, Gerald Armchair
+    'O130378',  # Gimson, Ernest William Chair
+    'O130479',  # William Jones Chair
+    'O1009267',  # London Museum
 ]
 
 BUILDINGS = [
     {
-        "match": 'schr[oö]der|rietveld',
-        "title": 'Schröder House',
-        "maker": 'Gerrit Rietveld',
-        "year": '1924',
-        "intro": '里特維爾德的施羅德住宅。原色板塊與線條把住宅做成可以走動的構成主義繪畫。',
-    },
-    {
-        "match": 'glass house',
-        "title": 'Glass House',
-        "maker": 'Philip Johnson',
-        "year": '1949',
-        "intro": '菲利普·約翰遜的玻璃屋。完全透明的長方體把風景當成牆。',
-    },
-    {
-        "match": 'eames house|case study house 8|case study house no.? 8',
-        "title": 'Eames House',
-        "maker": 'Charles and Ray Eames',
-        "year": '1949',
-        "intro": '伊姆斯夫婦的住宅與工作室。彩鋼與玻璃的拼合，把工業構件做成居住的節奏。',
-    },
-    {
-        "match": 'villa cavrois|cavrois',
-        "title": 'Villa Cavrois',
-        "maker": 'Robert Mallet-Stevens',
-        "year": '1932',
-        "intro": '馬萊-史蒂文斯的卡弗魯瓦莊園。橙色磚與長水平窗，把現代主義做成一座對稱的莊園。',
-    },
-    {
-        "match": 'maison de verre',
-        "title": 'Maison de Verre',
-        "maker": 'Pierre Chareau',
-        "year": '1932',
-        "intro": '沙羅的玻璃之家。玻璃磚牆把巴黎宅院做成發光的盒子。',
+        "match": 'hill house',
+        "title": 'Hill House',
+        "maker": 'Charles Rennie Mackintosh',
+        "year": '1904',
+        "intro": '麥金托什的山之家。素牆與格狀窗把住宅收成垂直的節奏。',
     },
 ]
 
 TARGET_MIN = 32
 TARGET_MAX = 36
-TARGET = 35
+TARGET = 34
 ARCH_MAX = 6
 FURN_MAX = 14
 
@@ -353,11 +328,7 @@ def victoria() -> list[dict]:
 
 def commons_few() -> list[dict]:
     queries = [
-        'Exterieur Rietveld Schroderhuis in Utrecht, Bestanddeelnr 933-9354.jpg',
-        'Glass House 2006.jpg',
-        'Eames-House-Case-Study-House-No-8-Pacific-Palisades-California-04-2014a.jpg',
-        'Croix villa cavrois SE.jpg',
-        'Belgique - Bruxelles - Maison de verre - 01.jpg',
+        'The Hill House, Helensburgh, home of Architect Charles Rennie Mackintosh - panoramio.jpg',
     ]
     out: list[dict] = []
     seen: set[str] = set()
@@ -461,7 +432,7 @@ DROP = re.compile(
 )
 
 WANT = re.compile(
-    'poster|lithograph|plakat|albers|mucha|lautrec|grasset|morris|wright|ph[äa]nomen|wallpaper|strawberry|peacock|vase|chair|stool|table|bench|cabinet|thonet|hoffmann|sussex|thebes|mackmurdo|bugatti|majorelle|bauhaus|cassandre|alphabet|type|specimen|textile|paimio|secession|lembrée|lorenzaccio|sagot|vuillard|bonnard|werkstätte|book jacket|furniture|moser|salk|fallingwater|pantheon|farnsworth|savoye|ronchamp|kahn|notre-dame-du-haut|notre dame du haut|Notre|Dame|Haut|Corbusier|tugendhat|Villa|Tugendhat|Ludwig|Mies|Rohe|neue nationalgalerie|new national gallery|Neue|Nationalgalerie|Ludwig|Mies|Rohe|villa mairea|mairea|Villa|Mairea|Alvar|Aalto|kimbell|Kimbell|Museum|Louis|exeter|Phillips|Exeter|Academy|Library|Louis|crown hall|Crown|Hall|seagram|Seagram|Building|guggenheim|Solomon|Guggenheim|Frank|Lloyd|robie house|Robie|House|Frank|Lloyd|twa|Flight|Center|Eero|Saarinen|la tourette|sainte marie de la tourette|Sainte|Marie|Tourette|unit[eé] d.habitation|cite radieuse|cité radieuse|Unité|Habitation|schr[oö]der|rietveld|Schröder|Gerrit|Rietveld|einstein|Einstein|Tower|Erich|Mendelsohn|stockholm public library|stadsbibliotek|Stockholm|Public|Gunnar|Asplund|villa m[uü]ller|muller house|Müller|Adolf|Loos|stahl house|case study house 22|case study house no.? 22|Stahl|Pierre|Koenig|glass house|Glass|Philip|Johnson|eames house|case study house 8|case study house no.? 8|Eames|Charles|Eames|kaufmann desert house|desert house|Kaufmann|Desert|Richard|Neutra|villa cavrois|cavrois|Cavrois|Robert|Mallet|Stevens|maison de verre|Maison|Verre|Chareau',
+    'poster|lithograph|plakat|albers|mucha|lautrec|grasset|morris|wright|ph[äa]nomen|wallpaper|strawberry|peacock|vase|chair|stool|table|bench|cabinet|thonet|hoffmann|sussex|thebes|mackmurdo|bugatti|majorelle|bauhaus|cassandre|alphabet|type|specimen|textile|paimio|secession|lembrée|lorenzaccio|sagot|vuillard|bonnard|werkstätte|book jacket|furniture|moser|salk|fallingwater|pantheon|farnsworth|savoye|ronchamp|kahn|notre-dame-du-haut|notre dame du haut|Notre|Dame|Haut|Corbusier|tugendhat|Villa|Tugendhat|Ludwig|Mies|Rohe|neue nationalgalerie|new national gallery|Neue|Nationalgalerie|Ludwig|Mies|Rohe|villa mairea|mairea|Villa|Mairea|Alvar|Aalto|kimbell|Kimbell|Museum|Louis|exeter|Phillips|Exeter|Academy|Library|Louis|crown hall|Crown|Hall|seagram|Seagram|Building|guggenheim|Solomon|Guggenheim|Frank|Lloyd|robie house|Robie|House|Frank|Lloyd|twa|Flight|Center|Eero|Saarinen|la tourette|sainte marie de la tourette|Sainte|Marie|Tourette|unit[eé] d.habitation|cite radieuse|cité radieuse|Unité|Habitation|schr[oö]der|rietveld|Schröder|Gerrit|Rietveld|einstein|Einstein|Tower|Erich|Mendelsohn|stockholm public library|stadsbibliotek|Stockholm|Public|Gunnar|Asplund|villa m[uü]ller|muller house|Müller|Adolf|Loos|stahl house|case study house 22|case study house no.? 22|Stahl|Pierre|Koenig|glass house|Glass|Philip|Johnson|eames house|case study house 8|case study house no.? 8|Eames|Charles|Eames|kaufmann desert house|desert house|Kaufmann|Desert|Richard|Neutra|villa cavrois|cavrois|Cavrois|Robert|Mallet|Stevens|maison de verre|Maison|Verre|Chareau|hill house|Hill|Rennie|Mackintosh|yale center for british art|yale british art|Yale|British',
     re.I,
 )
 
