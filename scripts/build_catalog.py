@@ -23,57 +23,82 @@ NO_CORS_HOSTS = [
 ]
 
 CMA_PINNED = [
-    '144919',  # Cover for a Box
-    '160037',  # Nautilus Reading Lamp
-    '107207',  # The Irish and American Bar, Rue Royale
-    '107208',  # Miss Loïe Fuller
-    '124712',  # The Culprit
-    '125925',  # Houses in the Courtyard
-    '125926',  # Street Scene from Above
-    '126680',  # A Woman Passing By
-    '129164',  # The Pastry Shop
-    '129165',  # The Cook
-    '153491',  # Musée Grévin, Black Magic
-    '157056',  # The Dance
-    '168954',  # An Alphabet: D is for Dandy
-    '169669',  # The question is, not whether...
-    '169670',  # Help! My cutlet's being stolen!
-    '170057',  # An Almanac of Twelve Sports: Boxing
-    '312102',  # Morphine Addict
-    '79235',  # Blind Man's Bluff
+    '172833',  # Artichoke Vase
+    '173951',  # Covered Box
+    '107209',  # Miss May Belfort
+    '107210',  # Elles
+    '125927',  # Boulevard
+    '125929',  # The Costermonger
+    '129166',  # The Two Sisters-in-Law
+    '129168',  # The Avenue
+    '133685',  # L'Honnête ouvrier
+    '167908',  # Gil Blas Illustré: At the Water's Edge (A l'Eau)
+    '167961',  # The Aura of Noon
+    '167973',  # Les Maitres de L'Affiche: Pl. 13, Saxoléine
+    '169671',  # You can bawl...
+    '169672',  # You'll learn...
 ]
 
 VAM_PINNED = [
-    'O22774',  # Long Chair
-    'O371753',  # Breuer, Marcel Lajos Wassily chair, armchair
-    'O122265',  # Model ST14
-    'O124367',  # Charpentier, Alexandre-Louis-Marie Door furniture
-    'O124431',  # Furniture Mount
-    'O1264771',  # Joan's chair
-    'O128679',  # Callaghan, William Astronomer's chair
-    'O129263',  # Coates, Wells OBE Desk
-    'O129264',  # MR20 Armchair
-    'O130050',  # Pritchard, John Craven Cabinet
-    'O130182',  # Dining chair, model SF/SC
-    'O130191',  # Summers, Gerald Armchair
-    'O130378',  # Gimson, Ernest William Chair
-    'O130479',  # William Jones Chair
-    'O1009267',  # London Museum
+    'O371978',  # Model B64
+    'O58657',  # Wooden armchair
+    'O130991',  # Fry, Roger Eliot Chair
+    'O131463',  # Le Corbusier Stool
+    'O134563',  # Basile, Ernesto Chair
+    'O1393102',  # The new Isokon chair / [Isokon Furniture Company]
+    'O144029',  # Dieckmann, Erich Chair
+    'O144030',  # Dieckmann, Erich Armchair
+    'O144038',  # Heal, Ambrose (Sir) Armchair
+    'O144122',  # Joel, Betty Desk chair
+    'O144628',  # Dunn, Geoffrey Cabinet
+    'O170159',  # Unknown Chair
+    'O170974',  # Brown, Ford Madox Armchair
+    'O176184',  # MR chair
+    'O101234',  # Silence, The Enemy Is Watching Out For Your Secrets
+    'O101389',  # Libertad de Expresion
 ]
 
 BUILDINGS = [
     {
-        "match": 'hill house',
-        "title": 'Hill House',
-        "maker": 'Charles Rennie Mackintosh',
-        "year": '1904',
-        "intro": '麥金托什的山之家。素牆與格狀窗把住宅收成垂直的節奏。',
+        "match": 'palais stoclet|stoclet',
+        "title": 'Palais Stoclet',
+        "maker": 'Josef Hoffmann',
+        "year": '1911',
+        "intro": '霍夫曼的斯托克來宮。大理石牆面與極細的銅線，把維也納分離派做成一座宅邸。',
+    },
+    {
+        "match": 'johnson wax|sc johnson|administration building racine',
+        "title": 'Johnson Wax Headquarters',
+        "maker": 'Frank Lloyd Wright',
+        "year": '1939',
+        "intro": '賴特的強生製蠟公司總部。蘑菇柱與玻璃管天花把辦公廳做成一座森林。',
+    },
+    {
+        "match": 'beinecke',
+        "title": 'Beinecke Rare Book and Manuscript Library',
+        "maker": 'Gordon Bunshaft',
+        "year": '1963',
+        "intro": '邦沙夫特的拜內克古籍圖書館。大理石牆把日光濾成內部的琥珀色。',
+    },
+    {
+        "match": 'casa del fascio|casa del popolo|giuseppe terragni',
+        "title": 'Casa del Fascio',
+        "maker": 'Giuseppe Terragni',
+        "year": '1936',
+        "intro": '特拉尼的科莫法西斯宮。白色格柵立面把理性主義做成幾乎抽象的幾何。',
+    },
+    {
+        "match": 'yale center for british art|yale british art',
+        "title": 'Yale Center for British Art',
+        "maker": 'Louis Kahn',
+        "year": '1977',
+        "intro": '路易斯·康的耶魯英國藝術中心。不鏽鋼與混凝土的格子，把美術館做成街道的一部分。',
     },
 ]
 
 TARGET_MIN = 32
 TARGET_MAX = 36
-TARGET = 34
+TARGET = 35
 ARCH_MAX = 6
 FURN_MAX = 14
 
@@ -328,7 +353,11 @@ def victoria() -> list[dict]:
 
 def commons_few() -> list[dict]:
     queries = [
-        'The Hill House, Helensburgh, home of Architect Charles Rennie Mackintosh - panoramio.jpg',
+        '20120923 Brussels PalaisStoclet Hoffmann DSC06725 PtrQs.jpg',
+        'Johnson C. Smith University Bulletin (1964) (IA johnsoncsmithuni30john).pdf',
+        'Beinecke-Rare-Book-Manuscript-Library-Interior-Yale-University-New-Haven-Connecticut-Apr-2014-b.jpg',
+        'Casa del Fascio (Como) 02.jpg',
+        'Guard at Yale Center for British Art - New Haven - CT - USA (7097630341).jpg',
     ]
     out: list[dict] = []
     seen: set[str] = set()
@@ -432,7 +461,7 @@ DROP = re.compile(
 )
 
 WANT = re.compile(
-    'poster|lithograph|plakat|albers|mucha|lautrec|grasset|morris|wright|ph[äa]nomen|wallpaper|strawberry|peacock|vase|chair|stool|table|bench|cabinet|thonet|hoffmann|sussex|thebes|mackmurdo|bugatti|majorelle|bauhaus|cassandre|alphabet|type|specimen|textile|paimio|secession|lembrée|lorenzaccio|sagot|vuillard|bonnard|werkstätte|book jacket|furniture|moser|salk|fallingwater|pantheon|farnsworth|savoye|ronchamp|kahn|notre-dame-du-haut|notre dame du haut|Notre|Dame|Haut|Corbusier|tugendhat|Villa|Tugendhat|Ludwig|Mies|Rohe|neue nationalgalerie|new national gallery|Neue|Nationalgalerie|Ludwig|Mies|Rohe|villa mairea|mairea|Villa|Mairea|Alvar|Aalto|kimbell|Kimbell|Museum|Louis|exeter|Phillips|Exeter|Academy|Library|Louis|crown hall|Crown|Hall|seagram|Seagram|Building|guggenheim|Solomon|Guggenheim|Frank|Lloyd|robie house|Robie|House|Frank|Lloyd|twa|Flight|Center|Eero|Saarinen|la tourette|sainte marie de la tourette|Sainte|Marie|Tourette|unit[eé] d.habitation|cite radieuse|cité radieuse|Unité|Habitation|schr[oö]der|rietveld|Schröder|Gerrit|Rietveld|einstein|Einstein|Tower|Erich|Mendelsohn|stockholm public library|stadsbibliotek|Stockholm|Public|Gunnar|Asplund|villa m[uü]ller|muller house|Müller|Adolf|Loos|stahl house|case study house 22|case study house no.? 22|Stahl|Pierre|Koenig|glass house|Glass|Philip|Johnson|eames house|case study house 8|case study house no.? 8|Eames|Charles|Eames|kaufmann desert house|desert house|Kaufmann|Desert|Richard|Neutra|villa cavrois|cavrois|Cavrois|Robert|Mallet|Stevens|maison de verre|Maison|Verre|Chareau|hill house|Hill|Rennie|Mackintosh|yale center for british art|yale british art|Yale|British',
+    'poster|lithograph|plakat|albers|mucha|lautrec|grasset|morris|wright|ph[äa]nomen|wallpaper|strawberry|peacock|vase|chair|stool|table|bench|cabinet|thonet|hoffmann|sussex|thebes|mackmurdo|bugatti|majorelle|bauhaus|cassandre|alphabet|type|specimen|textile|paimio|secession|lembrée|lorenzaccio|sagot|vuillard|bonnard|werkstätte|book jacket|furniture|moser|salk|fallingwater|pantheon|farnsworth|savoye|ronchamp|kahn|notre-dame-du-haut|notre dame du haut|Notre|Dame|Haut|Corbusier|tugendhat|Villa|Tugendhat|Ludwig|Mies|Rohe|neue nationalgalerie|new national gallery|Neue|Nationalgalerie|Ludwig|Mies|Rohe|villa mairea|mairea|Villa|Mairea|Alvar|Aalto|kimbell|Kimbell|Museum|Louis|exeter|Phillips|Exeter|Academy|Library|Louis|crown hall|Crown|Hall|seagram|Seagram|Building|guggenheim|Solomon|Guggenheim|Frank|Lloyd|robie house|Robie|House|Frank|Lloyd|twa|Flight|Center|Eero|Saarinen|la tourette|sainte marie de la tourette|Sainte|Marie|Tourette|unit[eé] d.habitation|cite radieuse|cité radieuse|Unité|Habitation|schr[oö]der|rietveld|Schröder|Gerrit|Rietveld|einstein|Einstein|Tower|Erich|Mendelsohn|stockholm public library|stadsbibliotek|Stockholm|Public|Gunnar|Asplund|villa m[uü]ller|muller house|Müller|Adolf|Loos|stahl house|case study house 22|case study house no.? 22|Stahl|Pierre|Koenig|glass house|Glass|Philip|Johnson|eames house|case study house 8|case study house no.? 8|Eames|Charles|Eames|kaufmann desert house|desert house|Kaufmann|Desert|Richard|Neutra|villa cavrois|cavrois|Cavrois|Robert|Mallet|Stevens|maison de verre|Maison|Verre|Chareau|hill house|Hill|Rennie|Mackintosh|yale center for british art|yale british art|Yale|British|palais stoclet|stoclet|Palais|Stoclet|Josef|johnson wax|sc johnson|administration building racine|Headquarters|beinecke|Beinecke|Rare|Book|Manuscript|Gordon|Bunshaft|casa del fascio|casa del popolo|giuseppe terragni|Casa|Fascio|Giuseppe|Terragni',
     re.I,
 )
 
